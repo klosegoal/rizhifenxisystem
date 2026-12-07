@@ -1,0 +1,28 @@
+# Visual Studio 缓存与编译产物
+.vs/
+x64/
+Debug/
+Release/
+ipch/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.exp
+*.lib
+*.tlog
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+*.user
+
+# 运行生成的临时数据（可由程序重新生成）
+logs.txt
+topk.txt
+suspicious.txt
+
+# 系统文件
+Thumbs.db
+desktop.ini
